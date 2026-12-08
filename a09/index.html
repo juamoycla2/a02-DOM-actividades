@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>A09 - Reserva de hotel</title>
+  <style>#result { white-space: pre-line; }</style>
+</head>
+<body>
+  <h1>Reserva de hotel</h1>
+  <label>Nombre: <input type="text" id="nameInput"></label>
+  <label>Habitación:
+    <select id="roomSelect">
+      <option value="estándar">Estándar (60 €/noche)</option>
+      <option value="superior">Superior (90 €/noche)</option>
+    </select>
+  </label>
+  <label>Edad: <input type="number" id="ageInput"></label>
+  <label>Noches: <input type="number" id="nightsInput"></label>
+  <button id="bookButton">Reservar</button>
+  <p id="result"></p>
+  <script src="hotel.js"></script>
+</body>
+</html>
